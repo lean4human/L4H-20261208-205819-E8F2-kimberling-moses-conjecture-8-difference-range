@@ -9,5 +9,34 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-205819-E8F2-kimberling-moses-conjecture-8-difference-range",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For the offset-one complementary pair $(a,b)$ satisfying $a_n=b_{2n}+b_{4n}+1$ and $b_0=1$, consider the equality printed in the second assertion of Conjecture 8:\n$$\n\\{a_n-a_{n-1}:n\\ge 1\\}=\\{1,2,3,4,5\\}.\n$$\nDoes this equality hold? The paragraph preceding the conjecture also defines $r$ as the increasing list of indices $n$ for which $a_n=7n+4$. Here the displayed equality is read literally, with differences taken in $a$.",
+          "title": "Kimberling–Moses Conjecture 8 on successive differences of the offset-one sequence a (printed formula)",
+          "value": "Successive gaps in the complementary sequence describe the spacing of its values among the positive integers. The printed formula specifies their exact set for offset one."
+        },
+        "zh": {
+          "statement": "设 $(a,b)$ 是满足 $a_n=b_{2n}+b_{4n}+1$ 且 $b_0=1$ 的偏移 1 互补数列对。猜想 8 的第二项断言印为\n$$\n\\{a_n-a_{n-1}:n\\ge 1\\}=\\{1,2,3,4,5\\}.\n$$\n这个等式成立吗？猜想前一段还定义了 $r$，即将满足 $a_n=7n+4$ 的下标 $n$ 按递增顺序排列所得的数列。本题按所印公式在 $a$ 中取相邻差值。",
+          "title": "Kimberling–Moses 猜想 8 的印刷公式：偏移 1 数列 a 的相邻差值集合",
+          "value": "互补数列的相邻差值刻画其各项在正整数中的间距。印刷公式对偏移 1 时的全部可能间距给出精确断言。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Clark Kimberling",
+          "Peter J. C. Moses"
+        ],
+        "locator": "§4, printed p. 9, Conjecture 8, second assertion, displayed equality with a_n − a_{n−1}.",
+        "path": "README.md",
+        "prior_credit": "Kimberling and Moses printed the conjecture, proved the offset-one bounds in Theorem 7, and gave the first terms of a in Table 3. Their bounds force every successive a-gap to lie between 6 and 8, and Table 3 gives witnesses for all three values. Their proof of Theorem 7 credits Ilya Bogdanov's 2019 derivation for the offset-one bounds.",
+        "revision": "b34b17ce472baf356aa9607bc74cc438ec9c58f1",
+        "sha256": "a3f17cdc15d16cd7c122a971f76940a315f54aae46cfb0bf59e3f82d1311ca02"
+      },
+      "state": "preparing",
+      "target_digest": "d358bccfa6ea86fd1f610ce1e965a5ca5013dab0be854a52016df39d9fcd8447"
+    }
+  }
 }
