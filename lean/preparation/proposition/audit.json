@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is included. The value zero belongs to neither range.",
+      "clause": "positive-complementary-sequences",
+      "conclusion": "The target requires the printed equality for every such pair satisfying the offset-one equation and initial condition.",
+      "definitions": "The image of each sequence gives a subset of the positive integers. The two subsets are disjoint and their union is all positive integers.",
+      "dependencies": "Section 1, printed p. 2, and the hypotheses of Theorem 7 on p. 8.",
+      "hypotheses": "Both sequences are strictly increasing and enumerate complementary parts of the positive integers.",
+      "nonvacuity": "The offset-one solution is constructed in independent Lean verification by assigning one value to a and six to b in each successive block of seven positive integers.",
+      "quantifiers": "For every pair of sequences a and b on the nonnegative integers, monotonicity and positivity hold at every index, disjointness at every pair of indices, and coverage at every positive integer.",
+      "scope_and_credit": "Clark Kimberling and Peter J. C. Moses define increasing complementary sequences in the 2021 journal article.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 0 both advanced subscripts are zero, so a(0) = 3.",
+      "clause": "offset-one-equation",
+      "conclusion": "The hypotheses select the offset-one sequences of Theorem 7 and Conjecture 8.",
+      "definitions": "The advanced subscripts are 2n and 4n, with the additive constant equal to one.",
+      "dependencies": "Theorem 7, equation (8), and the c = 1 row in Table 3.",
+      "hypotheses": "Both assumptions are imposed on the same complementary pair.",
+      "nonvacuity": "The Lean block construction verifies the equation at every index by splitting n into its three residues modulo 3.",
+      "quantifiers": "The equation holds for every nonnegative n, and the initial condition fixes b at zero.",
+      "scope_and_credit": "The article credits Ilya Bogdanov’s 2019 MathOverflow answer for the offset-one bounds used in Theorem 7.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first gap is a(1) − a(0) = 8 and belongs to the range. It violates the displayed equality.",
+      "clause": "printed-signed-gap-range",
+      "conclusion": "The signed gap set printed for a is asserted to equal exactly {1, 2, 3, 4, 5}, with both inclusions.",
+      "definitions": "Paper index n ≥ 1 equals Lean index m + 1. For every such index, Lean subtracts consecutive values of a in the integers.",
+      "dependencies": "Printed p. 9, Conjecture 8 second assertion and Table 3, with Theorem 7 on pp. 8–9. Equation (10), Example 10, and §7.2 support an index-sequence reading.",
+      "hypotheses": "The sequences satisfy the positive complement, seed and offset-one hypotheses.",
+      "nonvacuity": "Theorem 7 gives gaps between 6 and 8. Table 3 lists a(0), a(1), a(2), a(3) as 3, 11, 17, 24, realizing 8, 6, 7. Lean verifies the first gap in an eligible pair and refutes the equality.",
+      "quantifiers": "The equality is required of all admissible pairs. Set.range takes every adjacent difference starting at Lean index zero.",
+      "scope_and_credit": "The authors print the formula for a. The surrounding discussion concerns the increasing enumeration r of indices with a(n) = 7n + 4. The source and formal target explicitly register the displayed a formula.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1f4ec5ecf04abab09fdd316f61614b036e6a5861f45bafa2b4f6cf9097110a48",
+  "repository": "lean4human/L4H-20261208-205819-E8F2-kimberling-moses-conjecture-8-difference-range",
+  "reviewer_operation": "site-review-4MjdyMRI4_0EiDT80rNgeQBRpUKrxNa_seMQjZbTbpg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The official 2021 journal PDF and its TeX both print the second assertion of Conjecture 8 with a(n)−a(n−1). The frozen manuscript and both published translations state that reading and preserve the positive-integer partition, indexing, seed and recurrence. The Lean target takes exactly all successive signed gaps. Theorem 7 gives 7n+3 ≤ a(n) ≤ 7n+4. The four verified Table 3 values 3, 11, 17, 24 give the gaps 8, 6, 7, so the printed equality is already settled by evidence in the article. Theorem 7 credits Bogdanov’s derivation. Equation (10), Example 10, and §7.2 point to the contextual question about the gaps of r. The supplement uses c=6 in its displayed program and writes Differences[s] immediately after defining r. These facts distinguish the scope of the explicit registration from the contextual question. The independent Lean compilation against the frozen target proves its full negation.",
+  "source_digest": "a3f17cdc15d16cd7c122a971f76940a315f54aae46cfb0bf59e3f82d1311ca02",
+  "target_id": "proposition"
+}

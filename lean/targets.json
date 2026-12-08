@@ -24,6 +24,30 @@
           "value": "互补数列的相邻差值刻画其各项在正整数中的间距。印刷公式对偏移 1 时的全部可能间距给出精确断言。"
         }
       },
+      "review": {
+        "boundary_cases": "At index zero the recurrence gives a(0) = 3. The first difference a(1) − a(0) is included.",
+        "correspondence": {
+          "conclusion": "The successive a-gap set as printed is exactly {1, 2, 3, 4, 5}. The source bounds and Table 3 instead give the exact set {6, 7, 8}.",
+          "correspondence": "The fields of KimberlingMosesEightOffsetOne express each ordered complement condition. The source index n ≥ 1 corresponds to the natural-number argument n − 1 of Set.range. Both sides of the displayed equality are sets of integers.",
+          "definitions": "The positive integers are partitioned by the strictly increasing ranges of two sequences indexed by nonnegative integers. Successive gaps are integer differences.",
+          "hypotheses": "Both sequences are positive, strictly increasing, disjoint and exhaustive on the positive integers. They satisfy b(0) = 1 and a(n) = b(2n) + b(4n) + 1 at every nonnegative n.",
+          "reviewer": "site-review-4MjdyMRI4_0EiDT80rNgeQBRpUKrxNa_seMQjZbTbpg",
+          "scope": "The registration follows the a formula explicitly printed in the second assertion. Equation (10) defines an increasing index enumeration r. Its nonrecurrence is the first assertion. Example 10 and the §7.2 computation also provide context for the gap question about r.",
+          "source_statement": "Section 1, p. 2, defines complementary sequences. Theorem 7, Eq. (8), and Conjecture 8, second assertion, on pp. 8–9 give the offset-one setting and the exact printed formula."
+        },
+        "dependencies": "The journal definition, Theorem 7, (8), (10), Table 3, Example 10 and Program 7.2. The proof of Theorem 7 cites Bogdanov’s answer on MathOverflow. The formal disproof uses only the frozen Target import and the Mathlib dependencies of that target.",
+        "domains": "Natural-number indices starting at zero, positive-integer sequence values, and signed integer gaps.",
+        "evidence": {
+          "audit_sha256": "6697a9d7eaf6fe04e0810ab9d873d58b26a944e5b620b33e3f86971201791c3d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1f4ec5ecf04abab09fdd316f61614b036e6a5861f45bafa2b4f6cf9097110a48"
+        },
+        "nonvacuity": "Table 3 provides the initial terms. An independent Lean check constructs a pair satisfying all hypotheses and proves that the signed first gap is 8.",
+        "preparer": "site-publication-b34b17ce472baf356aa9607bc74cc438ec9c58f1",
+        "reviewer": "site-review-4MjdyMRI4_0EiDT80rNgeQBRpUKrxNa_seMQjZbTbpg",
+        "source_sha256": "a3f17cdc15d16cd7c122a971f76940a315f54aae46cfb0bf59e3f82d1311ca02",
+        "target_digest": "d358bccfa6ea86fd1f610ce1e965a5ca5013dab0be854a52016df39d9fcd8447"
+      },
       "source": {
         "authors": [
           "Clark Kimberling",
@@ -35,7 +59,7 @@
         "revision": "b34b17ce472baf356aa9607bc74cc438ec9c58f1",
         "sha256": "a3f17cdc15d16cd7c122a971f76940a315f54aae46cfb0bf59e3f82d1311ca02"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d358bccfa6ea86fd1f610ce1e965a5ca5013dab0be854a52016df39d9fcd8447"
     }
   }
